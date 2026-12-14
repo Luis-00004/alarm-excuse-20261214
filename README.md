@@ -6,6 +6,8 @@
 
 Competition: https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496
 
+Bounty: https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496
+
 ## Entry
 
 > Let's be honest: you set six alarms you never meant to obey, I let you snooze nine times — we were both lying, I just did it in beeps.

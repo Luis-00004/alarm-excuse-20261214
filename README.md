@@ -6,7 +6,7 @@
 
 Competition: https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496
 
-Bounty: https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496
+Bounty: [Alarm Clock Excuse](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
 ## Entry
 
